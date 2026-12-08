@@ -1,41 +1,30 @@
+# Simple File-Sharing Web Server
 
-# Python Socket-Based Web Server
-
-A TCP-based web server developed using Python Socket Programming to handle HTTP requests and serve different types of files.
+A Python socket-based HTTP file-sharing server developed for ENCS3320.
 
 ## Features
+- TCP socket communication on port 6394.
+- English and Arabic home pages.
+- Serves HTML, TXT, CSS, and JPG resources when the corresponding files are present.
+- Handles HTTP 400 Bad Request and 404 Not Found responses.
+- Prints client address, requested resource, response status, and request statistics.
 
-- TCP client-server communication.
-- HTTP request handling and response generation.
-- Supports HTML, CSS, TXT, and image files.
-- Supports English and Arabic web pages.
-- HTTP error handling and status responses.
-- Request logging and statistics.
+## Project Structure
+```text
+Python-Socket-Web-Server/
+├── server.py
+├── readme.txt
+└── html/
+    ├── home_en.html
+    └── home_ar.html
+```
 
-## Technologies Used
+## Run
+From the project root, run:
+```bash
+python server.py
+```
+Then open `http://localhost:6394/` or `http://localhost:6394/ar`.
 
-- Python
-- Socket Programming
-- TCP/IP
-- HTTP
-- File Handling
-
-## How to Run
-
-1. Clone the repository.
-2. Navigate to the project directory.
-3. Run the main Python server file.
-4. Open a web browser and connect to the server address and port.
-
-## Project Goals
-
-- Understand socket programming.
-- Explore TCP communication.
-- Understand HTTP request-response mechanisms.
-- Practice network programming using Python.
-
-## Author
-
-Abdalrahman Alhelou
-
-Cybersecurity Student | Software Developer
+## Notes
+The original HTML pages reference `/css/style.css`, `/imgs/ahmad.jpg`, `/imgs/abdalrahman.jpg`, `/notes.txt`, and `/test.html`. Those supporting files were not present among the recovered uploaded files, so they are not included in this archive. Add the original assets before expecting those links and images to work.
